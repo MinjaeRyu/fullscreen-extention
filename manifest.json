@@ -1,0 +1,25 @@
+{
+    "manifest_version": 3,
+    "name": "Fullscreen Toggle",
+    "version": "1.0",
+    "description": "Click the extension icon to toggle fullscreen mode",
+    "permissions": ["scripting", "activeTab"],
+    "background": {
+        "service_worker": "main.js"
+    },
+    "action": {
+        "default_title": "Toggle Fullscreen",
+        "theme_icons": [
+            {
+                "light": "icon-black.png",
+                "dark": "icon-white.png",
+                "size": 32
+            }
+        ]
+    },
+    "icons": {
+        "16": "icon.png",
+        "48": "icon.png",
+        "128": "icon.png"
+    }
+}
